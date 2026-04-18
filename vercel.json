@@ -1,0 +1,18 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel-framework.json",
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "regions": ["hkg"],
+  "env": {
+    "AKSHARE_BACKEND_URL": {
+      "description": "AKShare Python backend URL (deploy separately to Railway/Render)",
+      "value": ""
+    },
+    "AKSHARE_ENABLED": {
+      "description": "Enable AKShare data source",
+      "value": "true"
+    }
+  }
+}
